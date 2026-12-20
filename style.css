@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
- 
+
 * {
     box-sizing: border-box;
 }
@@ -12,9 +11,9 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #daa85a;
+    background-image: src=();
     color: #362307;
-    font-family: 'Goudy Bookletter 1911', serif;
+    font-family: "Papyrus", "Comic Sans MS", "Courier New", sans-serif;
     text-align: center;
 }
  
@@ -30,7 +29,7 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background: #362307;
+    background-image: url(https://i.pinimg.com/originals/12/3f/f2/123ff2fe58086262ea9aad1811ffd2e8.jpg);
     color: #eedbb8;
     border-right: 4px solid #eedbb8;
     padding: 24px 14px;
@@ -69,7 +68,7 @@ section {
     height: 100%;
     padding-top: 24px;
     background-color: #644413;
-    background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    background-image: url("https://i.pinimg.com/originals/c1/26/4b/c1264b2eefbbab5272330b4e6a7343b4.png");
     border: 7px solid #362307;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
@@ -155,9 +154,8 @@ ul {
 }
  
 figure img {
-    width: 100%;
-    height: 95px;
-    object-fit: cover;
+    width: 100px;
+    height: 100px;
     display: block;
 }
  
@@ -166,3 +164,7 @@ figcaption {
     margin-top: 4px;
 }
  
+@font-face {
+  font-family: Papyrus; 
+  src: url("papyrus.ttf"); 
+}
