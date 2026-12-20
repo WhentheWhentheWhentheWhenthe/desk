@@ -11,7 +11,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-image: src=();
+    background-image: url(https://server.wallpaperalchemy.com/storage/wallpapers/92/windows-xp-wallpaper-bliss-4k-wallpaper.jpeg);
     color: #362307;
     font-family: "Papyrus", "Comic Sans MS", "Courier New", sans-serif;
     text-align: center;
@@ -29,8 +29,8 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background-image: url(https://i.pinimg.com/originals/12/3f/f2/123ff2fe58086262ea9aad1811ffd2e8.jpg);
-    color: #eedbb8;
+    background-image: url("https://i.pinimg.com/originals/12/3f/f2/123ff2fe58086262ea9aad1811ffd2e8.jpg");
+    color: #94640b;
     border-right: 4px solid #eedbb8;
     padding: 24px 14px;
     text-align: left;
